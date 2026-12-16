@@ -60,27 +60,6 @@ npm run server
 | `POST` | `/api/exam/submit` | Grades submitted answers and saves the attempt |
 | `GET` | `/api/results` | Returns up to 50 recent exam attempts |
 
-## Project Structure
-
-```text
-├── data/
-│   ├── questions.json       # Exam configuration, questions, and answer key
-│   └── results.json         # Auto-created persisted attempt history (gitignored)
-├── public/
-│   └── favicon.svg          # SimpleExam™ SVG icon
-├── scripts/
-│   └── dev.js               # Runs Express API + Vite dev server together
-├── server/
-│   └── index.js             # Express server and grading logic
-└── src/
-    ├── components/
-    │   ├── InfoPages.jsx    # Student Guide, Privacy Policy, Terms & Conditions
-    │   └── Logo.jsx         # SimpleExam™ SVG trademark logo
-    ├── App.jsx              # Main application state and views
-    ├── index.css            # Responsive & dark/light theme styles
-    └── main.jsx             # React entry point
-```
-
 ## License
 
 See [LICENSE](LICENSE).
