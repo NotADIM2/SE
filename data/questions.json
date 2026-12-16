@@ -1,0 +1,133 @@
+{
+  "exam": {
+    "id": "web-fundamentals-101",
+    "title": "Web & Computer Science Fundamentals",
+    "description": "A short assessment covering HTTP, JavaScript, HTML/CSS, and core CS concepts.",
+    "durationMinutes": 15,
+    "passingPercentage": 60,
+    "marksPerQuestion": 1,
+    "negativeMarking": 0
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "question": "Which HTTP status code indicates that a resource was successfully created?",
+      "options": ["200 OK", "201 Created", "204 No Content", "301 Moved Permanently"],
+      "correctAnswer": "201 Created",
+      "explanation": "201 Created indicates that the request has succeeded and led to the creation of a new resource."
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "question": "In JavaScript, which method converts a JSON string into a JavaScript object?",
+      "options": ["JSON.stringify()", "JSON.parse()", "JSON.toObject()", "JSON.decode()"],
+      "correctAnswer": "JSON.parse()",
+      "explanation": "JSON.parse() parses a JSON string and constructs the JavaScript value or object described by the string."
+    },
+    {
+      "id": 3,
+      "type": "tf",
+      "question": "True or False: In CSS Flexbox, 'justify-content' aligns items along the main axis.",
+      "options": ["True", "False"],
+      "correctAnswer": "True",
+      "explanation": "justify-content controls alignment along the main axis, whereas align-items controls the cross axis."
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "question": "Which data structure operates on a Last-In, First-Out (LIFO) principle?",
+      "options": ["Queue", "Stack", "Linked List", "Hash Table"],
+      "correctAnswer": "Stack",
+      "explanation": "A stack follows LIFO: the most recently pushed element is the first one popped."
+    },
+    {
+      "id": 5,
+      "type": "short",
+      "question": "What does HTML stand for?",
+      "acceptedAnswers": ["hypertext markup language", "hyper text markup language"],
+      "correctAnswer": "HyperText Markup Language",
+      "explanation": "HTML stands for HyperText Markup Language, the standard markup language for web pages."
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "question": "Which HTTP method is idempotent and typically used to replace an entire existing resource?",
+      "options": ["POST", "PATCH", "PUT", "CONNECT"],
+      "correctAnswer": "PUT",
+      "explanation": "PUT replaces the target resource with the request payload and is idempotent."
+    },
+    {
+      "id": 7,
+      "type": "tf",
+      "question": "True or False: 'const' in JavaScript makes an object's properties completely immutable.",
+      "options": ["True", "False"],
+      "correctAnswer": "False",
+      "explanation": "'const' prevents reassigning the variable binding, but properties of a const object can still be mutated unless frozen."
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "question": "What is the average-case time complexity of looking up a key in a hash table?",
+      "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+      "correctAnswer": "O(1)",
+      "explanation": "Hash tables provide O(1) average-case lookup time via hashing."
+    },
+    {
+      "id": 9,
+      "type": "short",
+      "question": "Which React hook is used to manage local state inside a functional component?",
+      "acceptedAnswers": ["usestate", "use state"],
+      "correctAnswer": "useState",
+      "explanation": "useState is the built-in React hook for declaring and updating local component state."
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "question": "Which HTML element is semantically best suited for the primary navigation links of a site?",
+      "options": ["<div class='nav'>", "<section>", "<nav>", "<aside>"],
+      "correctAnswer": "<nav>",
+      "explanation": "The <nav> element represents a section of a page that provides navigation links."
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "question": "Which Git command creates a new branch and immediately switches to it?",
+      "options": ["git branch new-branch", "git checkout -b new-branch", "git merge new-branch", "git init new-branch"],
+      "correctAnswer": "git checkout -b new-branch",
+      "explanation": "git checkout -b <branch> (or git switch -c <branch>) creates a new branch and switches to it."
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "question": "In SQL, which clause is used to filter rows before grouping?",
+      "options": ["HAVING", "WHERE", "ORDER BY", "GROUP BY"],
+      "correctAnswer": "WHERE",
+      "explanation": "WHERE filters individual rows before GROUP BY aggregates them; HAVING filters grouped results."
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "question": "What does HTTPS use to encrypt communication between a browser and a server?",
+      "options": ["FTP", "TLS/SSL", "SSH", "SMTP"],
+      "correctAnswer": "TLS/SSL",
+      "explanation": "HTTPS layers HTTP over TLS (Transport Layer Security, formerly SSL) to encrypt data in transit."
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "question": "Which JavaScript array method returns a new array containing only elements that pass a test function?",
+      "options": ["map()", "reduce()", "filter()", "forEach()"],
+      "correctAnswer": "filter()",
+      "explanation": "Array.prototype.filter() creates a shallow copy of the array containing elements that return true from the predicate."
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "question": "Which HTTP status code indicates that the client must authenticate itself to get the requested response?",
+      "options": ["400 Bad Request", "401 Unauthorized", "403 Forbidden", "404 Not Found"],
+      "correctAnswer": "401 Unauthorized",
+      "explanation": "401 Unauthorized means authentication is required and has failed or not yet been provided."
+    }
+  ]
+}
